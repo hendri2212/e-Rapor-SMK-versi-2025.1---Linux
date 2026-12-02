@@ -1,0 +1,25 @@
+=====================
+Aplikasi e-Rapor SMK
+=====================
+
+Selamat! Instalasi aplikasi e-Rapor SMK telah selesai dilakukan.
+Anda kini dapat mulai menggunakan aplikasi untuk mengelola data penilaian secara digital di sekolah.
+
+Untuk penggunaan optimal, pastikan:
+Melakukan pengaturan awal aplikasi sesuai panduan.
+Selalu membaca dan mengikuti panduan secara runut untuk menghidari terjadinya kesalahan prosedur.
+Mohon diperhatikan bahwa SELURUH DATA ERAPOR YANG TERSIMPAN AKAN DIHAPUS jika aplikasi di-uninstall, 
+Jika data sudah terisi, lakukan backup data terlebih dahulu sebelum menghapus / meng-uninstall aplikasi.
+
+Jangan sesekali uninstall Aplikasi jika Tidak ingin data terhapus.
+Jika Muncul Updater, segera lakukan Update tanpa harus menghapus aplikasi lama.
+
+Terima kasih telah menggunakan aplikasi e-Rapor SMK. Semoga aplikasi ini dapat membantu meningkatkan kualitas layanan pendidikan di sekolah Anda.
+
+
+Versi Aplikasi: V.2025.1
+pengembang
+
+
+## Dilarang memodifikasi dan memperjual-belikan aplikasi ini tanpa seijin Pengembang ##
+@2025
